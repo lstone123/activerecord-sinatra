@@ -1,0 +1,15 @@
+<h1>My list of restaurants!</h1>
+
+<% time = Time.now %>
+<%# er tag - allows us to execute ruby code but NOT print it inside our html %>
+
+<p><%= time %></p>
+<%# pe tag - allows us to execute ruby code and print it as a string inside our HTML %>
+
+<ol>
+  <% @restaurants.each do |restaurant| %>
+    <li><a href="/restaurants/<%= restaurant.id %>"><%= restaurant.name %></a></li>
+  <% end %>
+</ol>
+
+<a href="/">back to all restaurants</a>
